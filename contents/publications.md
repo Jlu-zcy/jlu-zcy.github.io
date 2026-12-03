@@ -1,6 +1,9 @@
-- XXXXXXX论文
+- M2Net: Unifying Scale-Specific Structures and Prototype Decomposition for Spatial-Temporal Forecasting
+Chengyang Zhou, Zijian Zhang#, Hao Miao, Chunxu Zhang, Ziming Liu, Chao Tang, Juncheng Hu, Irwin King
+The 43rd IEEE International Conference on Data Engineering (ICDE' 27) (CCF A)
 
-- XXXXXXX论文
+- FedDis: A Causal Disentanglement Framework for Federated Traffic Prediction
+Chengyang Zhou, Zijian Zhang#, Chunxu Zhang, Hao Miao, Yulin Zhang, Kedi Lyu, Juncheng Hu
+The Web Conference 2026 (WWW' 26) (CCF A)
 
-- XXXXXXX论文
 
