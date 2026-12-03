@@ -3,18 +3,17 @@
 I'm currently pursuing a Master's degree in XX at the Department of XX, XX University, XX.
 
 #### Email  
-<code>XX@XX.XX</code>  
-<code>XX@XX.XX</code>
+<code>chengyang25@mails.jlu.edu.cn</code>  
+<code>zcy13830821800@outlook.com</code>
 
 #### Education  
-**XX University**, Master of XX (XX – XX)  
-• GPA: XX/XX  
+**Jilin University**, Ph.D., College of Computer Science and Technology, Jilin University, 2025-Present  
 
-**XX University**, Exchange student <br>  
-• As a XX, represented my college as an outstanding student for a XX exchange program.  
+**Jilin University**, M.E., College of Software, Jilin University, 2023-2025  
 
-**XX University**, Honours Bachelor of XX (XX – XX)  
-• GPA: XX/XX (top XX%)  
+**Jilin University**, B.E., College of Software, Jilin University, 2018-2022
 
 #### Research Interests  
-XX, XX, XX, XX.
+**AI for Urban Application**: Time series analysis, spatio-temporal data mining, and urban region profiling;
+
+**LLM Agent**: Agent-enhanced urban computing.
