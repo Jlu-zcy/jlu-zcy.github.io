@@ -1,4 +1,4 @@
-[![XX](https://img.shields.io/badge/XX-github-blue?logo=github)](https://github.com/XX)
+%[![XX](https://img.shields.io/badge/XX-github-blue?logo=github)](https://github.com/XX)
 
 
 Hi! I am Chengyang Zhou (周程阳), currently a Ph.D. student at the College of Computer Science and Technology, Jilin University, Changchun, China, under the supervision of Prof. Zijian Zhang. Prior to my Ph.D. studies, I was fortunate to receive guidance from Prof. Xiaosong Han and Prof. Renchu Guan during both my undergraduate and master's studies.
