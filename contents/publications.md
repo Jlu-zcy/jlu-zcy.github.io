@@ -1,4 +1,4 @@
-- $M^2$Net: Unifying Scale-Specific Structures and Prototype Decomposition for Spatial-Temporal Forecasting<br>
+- M<sup>2</sup>Net: Unifying Scale-Specific Structures and Prototype Decomposition for Spatial-Temporal Forecasting<br>
 **Chengyang Zhou**, Zijian Zhang, Hao Miao, Chunxu Zhang, Ziming Liu, Chao Tang, Juncheng Hu, Irwin King<br>
 The 43rd IEEE International Conference on Data Engineering (ICDE' 27) (CCF A)
 
